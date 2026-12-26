@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder for a real smartwatch photo">
+  <rect width="800" height="600" fill="#EFE9DD"/>
+  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.5" fill="#9C917D">PLACEHOLDER</text>
+  <rect x="365" y="80" width="70" height="120" rx="18" fill="#E4DCCB" stroke="#B3A894" stroke-width="3"/>
+  <rect x="365" y="420" width="70" height="110" rx="18" fill="#E4DCCB" stroke="#B3A894" stroke-width="3"/>
+  <rect x="480" y="258" width="12" height="32" rx="5" fill="#B3A894"/>
+  <rect x="320" y="180" width="160" height="210" rx="52" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <rect x="340" y="204" width="120" height="162" rx="36" fill="#F1EBDF"/>
+  <text x="400" y="568" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6F6555">Replace with your smartwatch photo</text>
+</svg>

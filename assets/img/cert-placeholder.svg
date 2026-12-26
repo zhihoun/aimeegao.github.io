@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Placeholder for a certificate photo">
+  <rect width="400" height="300" fill="#F3EEE4"/>
+  <circle cx="200" cy="112" r="36" fill="none" stroke="#B3A894" stroke-width="3"/>
+  <circle cx="200" cy="112" r="24" fill="none" stroke="#C9BFAE" stroke-width="2"/>
+  <path d="M188 146 L180 178 L200 166 L220 178 L212 146" fill="none" stroke="#B3A894" stroke-width="3" stroke-linejoin="round"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#6F6555">Certificate photo</text>
+  <text x="200" y="244" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9C917D">replace with a certificate you actually hold</text>
+</svg>

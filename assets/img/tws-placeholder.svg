@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder for a real TWS earbuds photo">
+  <rect width="800" height="600" fill="#EFE9DD"/>
+  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.5" fill="#9C917D">PLACEHOLDER</text>
+  <rect x="350" y="225" width="24" height="58" rx="12" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <rect x="426" y="225" width="24" height="58" rx="12" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <circle cx="362" cy="205" r="34" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <circle cx="438" cy="205" r="34" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <rect x="290" y="300" width="220" height="160" rx="42" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <path d="M296 352 H504" stroke="#B3A894" stroke-width="3"/>
+  <circle cx="400" cy="404" r="5" fill="#C9BFAE"/>
+  <text x="400" y="548" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6F6555">Replace with your TWS earbuds photo</text>
+</svg>

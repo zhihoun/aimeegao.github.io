@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Placeholder for a real smartphone photo">
+  <rect width="800" height="600" fill="#EFE9DD"/>
+  <text x="40" y="52" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.5" fill="#9C917D">PLACEHOLDER</text>
+  <rect x="320" y="110" width="160" height="340" rx="26" fill="#FBF8F1" stroke="#B3A894" stroke-width="3"/>
+  <rect x="336" y="138" width="128" height="276" rx="12" fill="#F1EBDF"/>
+  <rect x="378" y="122" width="44" height="5" rx="2.5" fill="#C9BFAE"/>
+  <rect x="372" y="428" width="56" height="4" rx="2" fill="#C9BFAE"/>
+  <text x="400" y="548" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6F6555">Replace with your smartphone photo</text>
+</svg>
